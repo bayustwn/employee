@@ -16,6 +16,8 @@
     "lint": "npm run lint --workspaces",
     "lint:backend": "npm run lint --workspace employee-backend",
     "lint:frontend": "npm run lint --workspace employee-frontend",
+    "test": "npm run test --workspaces --if-present",
+    "test:frontend": "npm run test --workspace employee-frontend",
     "prisma:generate": "npm run prisma:generate --workspace employee-backend",
     "prisma:migrate": "npm run prisma:migrate --workspace employee-backend",
     "seed": "npm run seed --workspace employee-backend"

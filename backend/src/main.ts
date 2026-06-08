@@ -13,7 +13,10 @@ async function bootstrap() {
   app.use(helmet());
   app.use(cookieParser());
   app.enableCors({
-    origin: config.getOrThrow<string>("FRONTEND_ORIGIN"),
+    origin: config
+      .getOrThrow<string>("FRONTEND_ORIGIN")
+      .split(",")
+      .map((origin) => origin.trim()),
     credentials: true,
   });
   app.useGlobalPipes(

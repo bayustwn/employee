@@ -1,0 +1,8 @@
+<svg width="760" height="760" viewBox="0 0 760 760" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <circle cx="540" cy="350" r="360" stroke="black" stroke-opacity="0.15" stroke-width="1"/>
+  <circle cx="540" cy="350" r="300" stroke="black" stroke-opacity="0.15" stroke-width="1"/>
+  <circle cx="540" cy="350" r="230" stroke="black" stroke-opacity="0.15" stroke-width="1"/>
+  <circle cx="540" cy="350" r="160" stroke="black" stroke-opacity="0.15" stroke-width="1"/>
+  <path d="M52 696C172 632 265 543 331 429C402 306 491 214 638 155" stroke="white" stroke-opacity="0.06" stroke-width="1.5"/>
+  <path d="M20 610C152 556 251 475 318 355C391 224 481 143 620 86" stroke="white" stroke-opacity="0.05" stroke-width="1.5"/>
+</svg>
