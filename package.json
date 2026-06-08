@@ -1,0 +1,27 @@
+{
+  "name": "employee",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Field Sales Management System monorepo.",
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "dev:backend": "npm run start:dev --workspace employee-backend",
+    "dev:frontend": "npm run dev --workspace employee-frontend",
+    "build": "npm run build --workspaces",
+    "build:backend": "npm run build --workspace employee-backend",
+    "build:frontend": "npm run build --workspace employee-frontend",
+    "lint": "npm run lint --workspaces",
+    "lint:backend": "npm run lint --workspace employee-backend",
+    "lint:frontend": "npm run lint --workspace employee-frontend",
+    "prisma:generate": "npm run prisma:generate --workspace employee-backend",
+    "prisma:migrate": "npm run prisma:migrate --workspace employee-backend",
+    "seed": "npm run seed --workspace employee-backend"
+  },
+  "engines": {
+    "node": ">=22.0.0",
+    "npm": ">=10.0.0"
+  }
+}
